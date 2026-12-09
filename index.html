@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lychee — LLM jobs and conversations with persistent history</title>
+<meta name="description" content="Lychee is an open-source toolkit for running LLM jobs and conversations with persistent history and dependency-injected services. Coming soon.">
+<style>
+:root{--bg:#fff8f6;--fg:#2b1d22;--muted:#6f5a60;--accent:#d6355b;--card:#fff;--line:#f0d9dd}
+@media (prefers-color-scheme:dark){:root{--bg:#1c1215;--fg:#f6e9ec;--muted:#b9a1a8;--accent:#ff7a96;--card:#26181c;--line:#3a2328}}
+*{box-sizing:border-box}
+html,body{height:100%;margin:0}
+body{background:var(--bg);color:var(--fg);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;display:flex;align-items:center;justify-content:center;padding:1.5rem}
+main{width:100%;max-width:52rem}
+.badge{display:inline-block;font-size:.75rem;letter-spacing:.08em;text-transform:uppercase;color:var(--accent);border:1px solid var(--accent);border-radius:999px;padding:.15rem .7rem}
+h1{font-size:clamp(2.2rem,7vw,3.5rem);margin:.5rem 0 .25rem;letter-spacing:-.02em}
+h1 span{color:var(--accent)}
+.pitch{font-size:1.1rem;color:var(--muted);margin:0 0 1.25rem;max-width:40rem}
+.grid{display:grid;gap:.9rem;grid-template-columns:1fr 1fr}
+@media (max-width:640px){.grid{grid-template-columns:1fr}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:.9rem 1.1rem}
+.card h2{font-size:1rem;margin:0 0 .3rem}
+.card p{margin:0;font-size:.9rem;color:var(--muted)}
+.pkgs{margin:1.1rem 0;font-size:.9rem;color:var(--muted)}
+code{font:.85rem ui-monospace,SFMono-Regular,Menlo,monospace;background:var(--card);border:1px solid var(--line);border-radius:6px;padding:.1rem .4rem;white-space:nowrap}
+.pkgs code{display:inline-block;margin:.15rem .1rem}
+footer{font-size:.9rem}
+a{color:var(--accent)}
+</style>
+</head>
+<body>
+<main>
+<span class="badge">Coming soon</span>
+<h1><span>Lychee</span></h1>
+<p class="pitch">An open-source toolkit for running LLM jobs and conversations with persistent history and dependency-injected services.</p>
+<div class="grid">
+<section class="card">
+<h2>Runner</h2>
+<p>Runs Jobs and keeps durable Conversations. Every run's records and history are persisted, so work can be resumed and reviewed instead of re-feeding context — saving tokens.</p>
+</section>
+<section class="card">
+<h2>Services</h2>
+<p>Capabilities such as Gmail or an LLM are injected into jobs and conversations through a fixed contract: scoped clients, typed read/write operations and an audit trail. Writes from the model need user approval.</p>
+</section>
+</div>
+<p class="pkgs">Planned packages:
+<code>@lychee-tools/runner</code>
+<code>@lychee-tools/contract</code>
+<code>@lychee-tools/service-*</code>
+(e.g. service-gmail, service-llm)</p>
+<footer>Nothing is released yet. Follow progress on <a href="https://github.com/lychee-tools">github.com/lychee-tools</a>.</footer>
+</main>
+</body>
+</html>
