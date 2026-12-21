@@ -1,8 +1,9 @@
 # lychee-tools.github.io
 
 Source of the landing page at <https://lychee.tools> for the open-source project
-[Lychee](https://github.com/lychee-tools): a toolkit for running LLM jobs and
-conversations with persistent history and dependency-injected services.
+[Lychee](https://github.com/lychee-tools).
+
+Build AI apps fast from plug-and-play services.
 
 The site is a single static file, `index.html` (inline CSS, no build step).
 `CNAME` binds the custom domain `lychee.tools`.
