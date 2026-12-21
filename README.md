@@ -36,6 +36,11 @@ no installed font is needed. Use the [primary icon](brand/primary-icon.svg) for
 the whole fruit without lettering or the [stacked lockup](brand/stacked.svg)
 when horizontal space is limited.
 
+For package READMEs shown on npm, use the [wordmark banner](brand/wordmark-banner.svg)
+as the `<img>` fallback and the dark wordmark as the `<source>`. The banner's
+cream plate keeps the lettering readable when a renderer displays the fallback
+on a dark background.
+
 The [full-bleed square mark](brand/mark-square.svg) is the source for avatars
 and app icons. Use the same opaque [1024 px PNG](brand/avatar-1024.png) for the
 GitHub org avatar and iOS app icon. For npm/Gravatar and other social avatars,
